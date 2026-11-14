@@ -512,11 +512,11 @@ export const locationContent = {
 "bandra": {
   title: "AC Repair & Service in Bandra East & West, Mumbai | SC Cool Service",
 
-  description: "Need AC repair in Bandra? SC Cool Service handles AC cooling problems, water leakage, servicing, gas filling and installation in Bandra East & West. Call 9793997768.",
+  description: "Looking for AC repair in Bandra East or West? SC Cool Service handles cooling issues, AC servicing, installation and maintenance in Mumbai. Call 9793997768 for availability and charges.",
 
   intro: "An AC that stops cooling properly can make everyday life uncomfortable, especially during Mumbai's hot and humid months. Sometimes the problem is as simple as a dirty filter. Other times, it could be a refrigerant leak, a faulty capacitor, or an issue with the outdoor unit. Whatever the problem, getting it checked early can help prevent further damage. At SC Cool Service, we help customers with AC repair and servicing in Bandra East and Bandra West. From apartments around Pali Hill and Carter Road to shops near Hill Road and offices in BKC, we understand that different spaces have different cooling needs. Whether your AC has started making an unusual sound, is dripping water, or simply isn't cooling the room as it used to, you can call us at +91 9793997768 to discuss the issue and arrange a service visit.",
 
-  focus: "AC repair in Bandra West and Bandra East, regular AC servicing, split and window AC repairs, cooling problems, indoor water leakage, AC installation, deep cleaning, gas leak inspection, inverter PCB troubleshooting and commercial AC maintenance.",
+  focus: "Bandra AC repair and servicing for split, window and inverter ACs; cooling faults, leakage, installation, cleaning, gas leak checks and maintenance. Customers searching for AC service near Bandra West, Mumbai, nearby AC repair, service costs, contact details or AC AMC services can enquire directly.",
 
   extra: {
     enabled: true,
@@ -524,18 +524,18 @@ export const locationContent = {
     serviceAreas: {
       enabled: true,
 
-      heading: "AC Repair & Service Across Bandra, Mumbai",
+      heading: "AC Service in Bandra East & West, Mumbai",
 
       description: "SC Cool Service provides AC repair and maintenance support across Bandra East and Bandra West. Whether you live in an apartment, run a shop or manage an office, you can contact our team for AC servicing and repair enquiries.",
 
       items: [
         {
-          heading: "AC Repair in Bandra West – From Pali Hill to Carter Road",
+          heading: "AC Repair and AC Service in Bandra West – Pali Hill to Carter Road",
 
           content: "Living close to the sea has its advantages, but the salty air and humidity around Bandra West can be tough on air conditioners. Outdoor units are exposed to moisture, and dust collecting on indoor filters can gradually affect airflow. We receive enquiries for AC repair in Bandra West from people dealing with weak cooling, dripping indoor units, unusual noises and ACs that keep switching off. SC Cool Service covers Pali Hill, Carter Road, Bandstand, Hill Road, Linking Road and surrounding neighbourhoods. Whether you have a split AC in your bedroom or a window AC in a small shop, our team can inspect the problem and explain what needs attention before proceeding with the repair."
         },
         {
-          heading: "AC Service in Bandra East and Bandra Kurla Complex",
+          heading: "AC Repair in Bandra East and AC Service Around BKC",
 
           content: "Bandra East has a mix of residential buildings, small businesses and busy commercial spaces. An AC running throughout the day in an office near BKC may need a different maintenance schedule from one used only at night in a residential apartment. We provide AC service in Bandra East for customers around Kalanagar, Bandra Kurla Complex and nearby areas. Common service requests include poor cooling, water leakage, cleaning, electrical problems and routine maintenance. If you're looking for AC repair in Bandra East, you can contact SC Cool Service to check technician availability and discuss your AC problem."
         }
@@ -553,12 +553,22 @@ export const locationContent = {
         {
           heading: "AC Repair in Bandra – When Your AC Isn't Cooling",
 
-          content: "Is your AC running but the room still feels warm? Before assuming that the gas needs refilling, it's worth checking the filters, airflow and condition of the indoor and outdoor units. Poor cooling can happen for several reasons, and refilling refrigerant without finding the actual problem may not solve it. Our AC repair service in Mumbai includes inspection of common cooling faults, water leakage, unusual sounds, electrical issues and faulty components. If you're searching for nearby AC repair in Bandra, call SC Cool Service and tell us what's happening with your unit."
+          content: "Is your AC running but the room still feels warm? Before assuming that the gas needs refilling, it's worth checking the filters, airflow and condition of the indoor and outdoor units. Poor cooling can happen for several reasons, and refilling refrigerant without finding the actual problem may not solve it. Our AC repair service in Mumbai includes inspection of common cooling faults, water leakage, unusual sounds, electrical issues and faulty components. If you searched for nearby AC repair or AC service near me while in Bandra, tell SC Cool Service your exact area and the symptoms. We can confirm whether a technician visit can be scheduled."
         },
         {
           heading: "AC Wash Service and Regular AC Cleaning",
 
           content: "Most people remember to clean their AC only when the cooling becomes noticeably weaker. Over time, dust can collect on the filters, blower and cooling coil, restricting airflow. In Mumbai's humid weather, regular cleaning also helps keep the unit in better working condition. Our AC wash service covers cleaning requirements based on the type and condition of the unit. Not every AC needs the same cleaning process, so the appropriate method should be selected after checking the system. If your AC hasn't been serviced for several months, you can enquire about a maintenance visit."
+        },
+        {
+          heading: "AC Service Price and Repair Cost in Bandra",
+
+          content: "Wondering about Bandra AC service price or AC repair cost before booking? The amount depends on whether your unit needs routine cleaning, diagnosis, a drainage fix, installation work or replacement parts. A split AC and a window AC may also require different work. Instead of advertising one price for every problem, we ask you to share the AC type, symptoms and location. Call 9793997768 to ask about the applicable visit and service charges. Any additional repair cost should be explained for your approval after inspection."
+        },
+        {
+          heading: "Nearby AC Service and Contact Number in Bandra",
+
+          content: "Searching for Bandra AC service, AC service near Bandra West Mumbai or a local AC service contact number? SC Cool Service accepts enquiries from Bandra East, Bandra West and nearby neighbourhoods. You can call or WhatsApp 9793997768 with your building or street name, AC brand and the issue you are facing. We will help you check service availability and the next available appointment; a nearby location does not guarantee an immediate visit."
         },
         {
           heading: "AC Installation in Bandra for Homes and Offices",
@@ -573,7 +583,7 @@ export const locationContent = {
         {
           heading: "AC AMC Services for Offices and Commercial Spaces",
 
-          content: "For a business that depends on air conditioning every day, unexpected breakdowns can be inconvenient. Regular maintenance helps identify developing problems before they interrupt normal operations. SC Cool Service accepts enquiries for AC AMC services in Bandra, including offices, shops and other commercial premises. The maintenance requirements for a single split AC will naturally differ from those of a property with several units. Contact us to discuss the number of ACs, usage patterns and the kind of maintenance support your property requires."
+          content: "For a business that depends on air conditioning every day, unexpected breakdowns can be inconvenient. Regular maintenance helps identify developing problems before they interrupt normal operations. SC Cool Service accepts enquiries for AC AMC services in Bandra, including offices, shops and other commercial premises. The maintenance requirements for a single split AC will naturally differ from those of a property with several units. If you are comparing AC AMC services near me, contact us with the number of units, their usage and the support you need. We can discuss maintenance availability and the scope and charges of any proposed arrangement."
         }
       ]
     },
@@ -599,6 +609,18 @@ export const locationContent = {
     {
       q: "Do you provide AC service in Bandra East?",
       a: "Yes, we accept AC service and repair enquiries from Bandra East, including Kalanagar, BKC and surrounding locations. You can contact us for cooling problems, cleaning, leakage inspection and general servicing."
+    },
+    {
+      q: "How much does AC servicing or repair cost in Bandra?",
+      a: "AC service prices vary by unit type, work required and parts, if any. Call 9793997768 to ask about inspection and service charges. The final repair estimate may require a technician to inspect the unit."
+    },
+    {
+      q: "Can I book AC service near Bandra West, Mumbai?",
+      a: "SC Cool Service accepts AC service enquiries from Bandra West, including Pali Hill, Hill Road and Carter Road. Share your exact location to confirm appointment availability."
+    },
+    {
+      q: "Do you offer AC AMC services near Bandra?",
+      a: "You can enquire about AC maintenance for homes, offices and commercial spaces in Bandra. Contact us to discuss the number of units and confirm available maintenance arrangements and charges."
     },
     {
       q: "What is the AC technician number for SC Cool Service?",
