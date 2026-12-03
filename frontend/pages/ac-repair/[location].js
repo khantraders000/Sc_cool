@@ -12,6 +12,7 @@ import Footer from "../../components/Footer";
 import { locations } from "../../data/locations";
 import { locationContent } from "data/locationContent";
 import GoogleReviewsCarousel from "components/GoogleReviewsCarousel";
+import FloatingActions from "components/FloatingActions";
 
 const PHONE = "+919793997768";
 const DISPLAY_PHONE = "+91 97939 97768";
@@ -1610,6 +1611,7 @@ const localContent = {
         <GoogleReviewsCarousel/>
 
       </main>
+    <FloatingActions/>
 
       {/* ===================================================
           EXISTING FOOTER
