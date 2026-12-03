@@ -510,7 +510,7 @@ export const locationContent = {
 
 
 "bandra": {
-  title: "AC Repair & Service in Bandra East & West, Mumbai | SC Cool Service",
+  title: "AC Repair & Service in Bandra West & East, Mumbai | SC Cool Service",
 
   description: "Need AC repair in Bandra? SC Cool Service handles AC cooling problems, water leakage, servicing, gas filling and installation in Bandra East & West. Call 9793997768. If you are searching for AC service near me while in Bandra, share your exact street or building location so we can confirm coverage and appointment availability.",
 
@@ -524,18 +524,18 @@ export const locationContent = {
     serviceAreas: {
       enabled: true,
 
-      heading: "AC Repair & Service Across Bandra, Mumbai",
+      heading: "Local AC Repair & Service Near You in Bandra, Mumbai",
 
       description: "SC Cool Service provides AC repair and maintenance support across Bandra East and Bandra West. Whether you live in an apartment, run a shop or manage an office, you can contact our team for AC servicing and repair enquiries.",
 
       items: [
         {
-          heading: "AC Repair in Bandra West – From Pali Hill to Carter Road",
+          heading: "AC Repair & Service in Bandra West – Pali Hill to Carter Road",
 
           content: "Living close to the sea has its advantages, but the salty air and humidity around Bandra West can be tough on air conditioners. Outdoor units are exposed to moisture, and dust collecting on indoor filters can gradually affect airflow. We receive enquiries for AC repair in Bandra West from people dealing with weak cooling, dripping indoor units, unusual noises and ACs that keep switching off. SC Cool Service covers Pali Hill, Carter Road, Bandstand, Hill Road, Linking Road and surrounding neighbourhoods. Whether you have a split AC in your bedroom or a window AC in a small shop, our team can inspect the problem and explain what needs attention before proceeding with the repair. Customers searching for AC repair Bandra West or AC service Bandra West can contact us with their AC model and the issue they are facing. For AC service in Bandra West, it helps to mention whether the problem started suddenly or the cooling has weakened over several weeks. This detail can make the first conversation about servicing or repair more useful."
         },
         {
-          heading: "AC Service in Bandra East and Bandra Kurla Complex",
+          heading: "AC Repair & Service in Bandra East and Bandra Kurla Complex",
 
           content: "Bandra East has a mix of residential buildings, small businesses and busy commercial spaces. An AC running throughout the day in an office near BKC may need a different maintenance schedule from one used only at night in a residential apartment. We provide AC service in Bandra East for customers around Kalanagar, Bandra Kurla Complex and nearby areas. Common service requests include poor cooling, water leakage, cleaning, electrical problems and routine maintenance. If you're looking for AC repair in Bandra East, you can contact SC Cool Service to check technician availability and discuss your AC problem. If your search is for AC repair in Bandra East, let us know whether the unit is at a home, shop or office so the enquiry can be handled appropriately. Customers searching for AC service Bandra East can also describe how often the AC is used and whether the issue affects one unit or several units in the building."
         }
@@ -545,35 +545,35 @@ export const locationContent = {
     services: {
       enabled: true,
 
-      heading: "Our AC Repair and Maintenance Services in Bandra",
+      heading: "AC Repair, Installation, Cleaning and Maintenance Services in Bandra",
 
       description: "Every AC problem has a different cause. Our services cover common cooling issues, routine cleaning, installation and maintenance requirements for residential and commercial air conditioners.",
 
       items: [
         {
-          heading: "AC Repair in Bandra – When Your AC Isn't Cooling",
+          heading: "Split, Window & Inverter AC Repair in Bandra",
 
-          content: "Is your AC running but the room still feels warm? Before assuming that the gas needs refilling, it's worth checking the filters, airflow and condition of the indoor and outdoor units. Poor cooling can happen for several reasons, and refilling refrigerant without finding the actual problem may not solve it. Our AC repair service in Mumbai includes inspection of common cooling faults, water leakage, unusual sounds, electrical issues and faulty components. If you're searching for nearby AC repair in Bandra, call SC Cool Service and tell us what's happening with your unit. Searching online for \"near by AC repair\" or \"AC service near me\" can bring up many options; when contacting SC Cool Service, explain whether the unit is not cooling, leaking or failing to start so we can discuss the next step. Our AC repair service in Mumbai is intended for customers who need a practical diagnosis, not just a quick guess about the fault. For Bandra AC repair enquiries, we recommend noting any error code or recent change in performance before contacting us."
+          content: "Is your AC running but the room still feels warm? Before assuming that the gas needs refilling, it's worth checking the filters, airflow and condition of the indoor and outdoor units. Poor cooling can happen for several reasons, and refilling refrigerant without finding the actual problem may not solve it. Our AC repair service in Mumbai includes inspection of common cooling faults, water leakage, unusual sounds, electrical issues and faulty components. If you're searching for nearby AC repair in Bandra, call SC Cool Service and tell us what's happening with your unit. Searching online for \"near by AC repair\" or \"AC service near me\" can bring up many options; when contacting SC Cool Service, explain whether the unit is not cooling, leaking or failing to start so we can discuss the next step. Our AC repair service in Mumbai is intended for customers who need a practical diagnosis, not just a quick guess about the fault. For Bandra AC repair enquiries, we recommend noting any error code or recent change in performance before contacting us. For inverter AC PCB repair, outdoor unit faults or AC water leakage repair in Bandra, ask whether inspection and component repair are available for your model. AC repair charges in Bandra depend on the diagnosis and any parts required."
         },
         {
-          heading: "AC Wash Service and Regular AC Cleaning",
+          heading: "AC Wash Service, Deep Cleaning and Servicing Charges in Bandra",
 
-          content: "Most people remember to clean their AC only when the cooling becomes noticeably weaker. Over time, dust can collect on the filters, blower and cooling coil, restricting airflow. In Mumbai's humid weather, regular cleaning also helps keep the unit in better working condition. Our AC wash service covers cleaning requirements based on the type and condition of the unit. Not every AC needs the same cleaning process, so the appropriate method should be selected after checking the system. If your AC hasn't been serviced for several months, you can enquire about a maintenance visit. If you are comparing Bandra near me AC service price or Bandra near me AC service cost, please ask about the applicable service charge and any additional work before confirming the visit. The final amount depends on the AC condition and the service required. If you are comparing Bandra AC service cost, Bandra AC service price, AC servicing charges in Mumbai or split AC servicing charges in Mumbai, remember that routine cleaning, deeper cleaning and repair work may be priced differently. Ask what the quoted service includes and whether inspection, materials or repairs are charged separately."
+          content: "Most people remember to clean their AC only when the cooling becomes noticeably weaker. Over time, dust can collect on the filters, blower and cooling coil, restricting airflow. In Mumbai's humid weather, regular cleaning also helps keep the unit in better working condition. Our AC wash service covers cleaning requirements based on the type and condition of the unit. Not every AC needs the same cleaning process, so the appropriate method should be selected after checking the system. If your AC hasn't been serviced for several months, you can enquire about a maintenance visit. If you are comparing Bandra near me AC service price or Bandra near me AC service cost, please ask about the applicable service charge and any additional work before confirming the visit. The final amount depends on the AC condition and the service required. If you are comparing Bandra AC service cost, Bandra AC service price, AC servicing charges in Mumbai or split AC servicing charges in Mumbai, remember that routine cleaning, deeper cleaning and repair work may be priced differently. Ask what the quoted service includes and whether inspection, materials or repairs are charged separately. If you need split AC deep cleaning or window AC cleaning in Bandra, describe the condition of the unit so the appropriate service can be discussed."
         },
         {
-          heading: "AC Installation in Bandra for Homes and Offices",
+          heading: "AC Installation, Uninstallation and Reinstallation in Bandra",
 
-          content: "Installing an AC involves more than fixing the indoor unit to a wall. The position of the unit, drainage arrangement, copper piping and outdoor unit placement can all affect how well the system works. We handle AC installation enquiries in Bandra for bedrooms, living rooms, offices and shops. If you're shifting to a new apartment or replacing an older AC, you can also ask about removal and reinstallation. AC installation charges depend on the type of unit, site conditions and additional materials needed. We recommend confirming the work and estimated cost before installation begins."
+          content: "Installing an AC involves more than fixing the indoor unit to a wall. The position of the unit, drainage arrangement, copper piping and outdoor unit placement can all affect how well the system works. We handle AC installation enquiries in Bandra for bedrooms, living rooms, offices and shops. If you're shifting to a new apartment or replacing an older AC, you can also ask about removal and reinstallation. AC installation charges depend on the type of unit, site conditions and additional materials needed. We recommend confirming the work and estimated cost before installation begins. For split AC installation or window AC installation in Bandra, share the unit type and site details. Ask about AC uninstallation charges separately if you are relocating an existing unit."
         },
         {
-          heading: "AC Gas Filling and Refrigerant Leak Checks",
+          heading: "AC Gas Filling and Refrigerant Leak Checks in Bandra",
 
-          content: "If your AC has gradually lost its cooling performance, low refrigerant could be one possible reason. However, a properly functioning sealed AC system should not need frequent gas refilling. When refrigerant is low, the cause should be investigated rather than repeatedly topping it up. Depending on the problem, servicing may involve leak inspection, repair and charging with the refrigerant specified for your AC model. Contact SC Cool Service to discuss gas filling and cooling-related repair requirements in Bandra."
+          content: "If your AC has gradually lost its cooling performance, low refrigerant could be one possible reason. However, a properly functioning sealed AC system should not need frequent gas refilling. When refrigerant is low, the cause should be investigated rather than repeatedly topping it up. Depending on the problem, servicing may involve leak inspection, repair and charging with the refrigerant specified for your AC model. Contact SC Cool Service to discuss gas filling and cooling-related repair requirements in Bandra. For AC gas filling charges in Bandra, share the model and cooling symptoms; the estimate depends on the refrigerant and the fault identified."
         },
         {
-          heading: "AC AMC Services for Offices and Commercial Spaces",
+          heading: "AC AMC – Annual Maintenance Contract Services in Bandra",
 
-          content: "For a business that depends on air conditioning every day, unexpected breakdowns can be inconvenient. Regular maintenance helps identify developing problems before they interrupt normal operations. SC Cool Service accepts enquiries for AC AMC services in Bandra, including offices, shops and other commercial premises. The maintenance requirements for a single split AC will naturally differ from those of a property with several units. Contact us to discuss the number of ACs, usage patterns and the kind of maintenance support your property requires. For people searching for AC AMC services near me, the right maintenance arrangement depends on the number of units, their usage and the agreed scope of work; please confirm plan availability and charges directly. For regular maintenance enquiries, it is useful to share the number of indoor and outdoor units, how many hours they run and whether the property is residential or commercial."
+          content: "For a business that depends on air conditioning every day, unexpected breakdowns can be inconvenient. Regular maintenance helps identify developing problems before they interrupt normal operations. SC Cool Service accepts enquiries for AC AMC services in Bandra, including offices, shops and other commercial premises. The maintenance requirements for a single split AC will naturally differ from those of a property with several units. Contact us to discuss the number of ACs, usage patterns and the kind of maintenance support your property requires. An annual maintenance contract can include scheduled preventive maintenance, depending on the agreed scope. For office AC repair in BKC, share the unit types and operating hours. For people searching for AC AMC services near me, the right maintenance arrangement depends on the number of units, their usage and the agreed scope of work; please confirm plan availability and charges directly. For regular maintenance enquiries, it is useful to share the number of indoor and outdoor units, how many hours they run and whether the property is residential or commercial."
         }
       ]
     },
@@ -581,9 +581,9 @@ export const locationContent = {
     contact: {
       enabled: true,
 
-      heading: "Need an AC Technician in Bandra? Here's How to Reach Us",
+      heading: "Bandra AC Service Contact Number & Technician Booking",
 
-      content: "If your AC has stopped working, you probably don't want to spend hours searching for an AC technician number or calling different service providers. You can contact SC Cool Service directly on +91 9793997768 for AC repair and servicing enquiries in Bandra. Let us know your location, AC brand, type of unit and the problem you're facing. This helps us understand your requirement before arranging a visit. Whether you need an AC service number for routine maintenance or an AC repair number for a cooling problem, you can call or WhatsApp us to check appointment availability. If you searched for Bandra near me AC service contact number, our direct contact is +91 9793997768. You can ask about Bandra near me AC service, pricing enquiries and appointment availability on the same number. If you need the Bandra AC service number or Bandra AC service contact number, call or WhatsApp +91 9793997768. This is SC Cool Service’s own number, not the official customer-care number of any AC manufacturer. If you own a Voltas, Carrier or Lloyd unit, tell us the model and fault so we can discuss whether independent service support is available; for manufacturer warranty claims or official customer care, contact the brand directly.",
+      content: "If your AC has stopped working, you probably don't want to spend hours searching for an AC technician number or calling different service providers. You can contact SC Cool Service directly on +91 9793997768 for AC repair and servicing enquiries in Bandra. Let us know your location, AC brand, type of unit and the problem you're facing. This helps us understand your requirement before arranging a visit. Whether you need an AC service number for routine maintenance or an AC repair number for a cooling problem, you can call or WhatsApp us to check appointment availability. If you searched for Bandra near me AC service contact number, our direct contact is +91 9793997768. You can ask about Bandra near me AC service, pricing enquiries and appointment availability on the same number. If you need the Bandra AC service number or Bandra AC service contact number, call or WhatsApp +91 9793997768. For AC service booking in Bandra, ask about the available appointment window and estimated visit charges. This is SC Cool Service’s own number, not the official customer-care number of any AC manufacturer. If you own a Voltas, Carrier or Lloyd unit, tell us the model and fault so we can discuss whether independent service support is available; for manufacturer warranty claims or official customer care, contact the brand directly.",
 
       phone: "+91 9793997768",
 
@@ -639,6 +639,14 @@ export const locationContent = {
     {
       q: "Do you offer AC maintenance for offices in BKC?",
       a: "We accept enquiries for office AC servicing and maintenance in Bandra Kurla Complex. Share the number and type of units installed so that the maintenance requirements can be discussed."
+    },
+    {
+      q: "How much does AC repair and servicing cost in Bandra?",
+      a: "AC service charges in Bandra depend on the unit type, cleaning required and any repair work. Call SC Cool Service to confirm the visit charge and ask for an estimate before approving additional work."
+    },
+    {
+      q: "Can I book inverter AC PCB repair in Bandra?",
+      a: "Share the AC model, error code and symptoms with SC Cool Service to check whether inspection and PCB repair support are available. A cooling fault does not always mean the PCB needs replacement."
     }
   ]
 },
