@@ -510,7 +510,7 @@ export const locationContent = {
 
 
 "bandra": {
-  title: "AC Repair & Service in Bandra East & West, Mumbai | SC Cool Service",
+  title: "AC Repair & Service in Bandra West & East, Mumbai | SC Cool Service",
 
   description: "Need AC repair in Bandra? SC Cool Service handles AC cooling problems, water leakage, servicing, gas filling and installation in Bandra East & West. Call 9793997768. If you are searching for AC service near me while in Bandra, share your exact street or building location so we can confirm coverage and appointment availability.",
 
